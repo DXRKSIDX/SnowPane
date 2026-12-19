@@ -28,7 +28,7 @@ SnowPane is a lightweight utility for Windows 11 that decorates your windows wit
 ## 📸 Preview
 
 <p align="center">
-  <img src="preview.png" alt="SnowPane Preview" width="100%">
+  <img src="preview_en.png" alt="SnowPane Preview" width="100%">
 </p>
 
 ## 💻 Requirements
@@ -85,7 +85,7 @@ SnowPane — небольшая утилита для Windows 11, которая
 ## 📸 Скриншоты
 
 <p align="center">
-  <img src="preview.png" alt="SnowPane Preview" width="100%">
+  <img src="preview_ru.png" alt="SnowPane Preview" width="100%">
 </p>
 
 ## 💻 Системные требования
