@@ -44,10 +44,6 @@ All settings are accessible through the tray menu.
 
 SnowPane is distributed under the **MIT License**. See [LICENSE](LICENSE) for details.
 
-## 👤 Author
-
-**DXRKSIDX**
-
 ---
 
 # Ru ❄️ SnowPane
@@ -95,10 +91,6 @@ SnowPane — небольшая утилита для Windows 11, которая
 ## 📄 Лицензия
 
 SnowPane распространяется под лицензией **MIT**. Подробности см. в файле [LICENSE](LICENSE).
-
-## 👤 Автор
-
-**DXRKSIDX**
 
 
 *Enjoy the winter magic!* ❄️
