@@ -1,9 +1,13 @@
+<p align="center">
+  <img src="banner.png" alt="SnowPane" width="100%">
+</p>
+
+<p align="center">
+  <i>Bring a little winter magic to your desktop.</i>
+</p>
 
 
-
-# En ❄️ SnowPane
-
-### Bring a little winter magic to your desktop.
+# En
 
 SnowPane is a lightweight utility for Windows 11 that decorates your windows with snow, icicles and festive garlands.
 
@@ -23,7 +27,9 @@ SnowPane is a lightweight utility for Windows 11 that decorates your windows wit
 
 ## 📸 Preview
 
-
+<p align="center">
+  <img src="preview.png" alt="SnowPane Preview" width="100%">
+</p>
 
 ## 💻 Requirements
 
@@ -49,9 +55,16 @@ SnowPane is distributed under the **MIT License**. See [LICENSE](LICENSE) for de
 
 ---
 
-# Ru ❄️ SnowPane
+<p align="center">
+  <img src="banner.png" alt="SnowPane" width="100%">
+</p>
 
-### Немного зимнего волшебства на вашем рабочем столе.
+<p align="center">
+  <i>Немного зимнего волшебства на вашем рабочем столе.</i>
+</p>
+
+
+# Ru 
 
 SnowPane — небольшая утилита для Windows 11, которая украшает окна снегом, сосульками и праздничными гирляндами.
 
@@ -71,7 +84,9 @@ SnowPane — небольшая утилита для Windows 11, которая
 
 ## 📸 Скриншоты
 
-
+<p align="center">
+  <img src="preview.png" alt="SnowPane Preview" width="100%">
+</p>
 
 ## 💻 Системные требования
 
